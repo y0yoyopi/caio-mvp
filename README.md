@@ -40,6 +40,11 @@ Nota de voz / chat ──► Gemini (transcripción multimodal)
 - `caio/schemas.py`: esquemas de salida estructurada (Tarea, AnalisisEntrevista, Oportunidad, MapaEmpresa).
 - `caio/llm.py`: llamadas a Gemini.
 - `caio/scoring.py`: fórmula de priorización.
+![description](img/img0.png)
+![description](img/img1.png)
+![description](img/img2.png)
+![description](img/img3.png)
+
 
 ## Siguientes pasos
 
