@@ -1,0 +1,31 @@
+{
+  "empresa": "Distribuidora Andina S.A.C. (empresa ficticia)",
+  "sector": "Distribución de consumo masivo, ~250 empleados, Lima",
+  "entrevistas": [
+    {
+      "nombre": "Entrevistada 1",
+      "rol": "Asistente contable",
+      "transcripcion": "Bueno, yo estoy en contabilidad hace tres años. Lo que más tiempo me come es la conciliación bancaria. Todos los días descargo los movimientos del banco en Excel y los cruzo uno por uno con las facturas que tenemos en el sistema. Eso me toma fácil dos horas diarias, a veces más a fin de mes. Lo otro es que los proveedores nos mandan las facturas en PDF por correo y yo tengo que copiar el RUC, el monto, la fecha, todo a mano a un Excel para luego subirlo al sistema. Son como 300 facturas al mes. Me equivoco a veces copiando un número y después hay que buscar el error, eso es lo que más me estresa. También hago el reporte de cuentas por pagar para el gerente todos los lunes, armo una tabla dinámica, eso me toma como una hora y media. Si me ahorrara tiempo me gustaría hacer más análisis, ver en qué estamos gastando de más, pero nunca me da el tiempo."
+    },
+    {
+      "nombre": "Entrevistado 2",
+      "rol": "Ejecutivo de atención al cliente",
+      "transcripcion": "Yo atiendo a las bodegas y minimarkets que nos compran. La mayoría escribe por WhatsApp. El 70% de mensajes son '¿dónde está mi pedido?' o '¿a qué hora llega el camión?'. Para responder tengo que entrar al sistema, buscar el pedido, luego llamar o escribir al jefe de almacén o al chofer para saber dónde está. Fácil son 80 mensajes al día entre los tres que estamos. También preguntan precios y si hay stock de tal producto, y eso lo veo en un Excel que nos mandan cada mañana. A veces el Excel está desactualizado y le digo al cliente que sí hay y luego no hay, y se molestan. Los reclamos sí me gusta atenderlos yo porque hay que calmar al cliente, eso no lo haría una máquina. Pero lo de dónde está mi pedido es todo el día lo mismo, es agotador."
+    },
+    {
+      "nombre": "Entrevistado 3",
+      "rol": "Jefe de almacén",
+      "transcripcion": "En almacén lo que más me quita tiempo es el papeleo. Cada despacho lleva su guía de remisión y la hacemos en el sistema, eso está bien, pero luego el inventario lo cuadramos en Excel porque el sistema no refleja bien las mermas. Todas las tardes hago el conteo y actualizo un Excel que mando a ventas y a atención al cliente, me toma una hora y media diaria. Además me llaman o me escriben por WhatsApp de atención al cliente todo el día preguntando por pedidos, eso me interrumpe un montón, calculo que una hora al día se me va en eso. Y cada semana armo el reporte de productos por vencer para el gerente comercial, eso es manual también, revisar lotes y fechas, como dos horas. Sinceramente me preocupa un poco que esto sea para reemplazar gente, en almacén somos varios."
+    },
+    {
+      "nombre": "Entrevistada 4",
+      "rol": "Analista de Recursos Humanos",
+      "transcripcion": "En RR.HH. somos dos. Cuando abrimos una convocatoria para vendedores o almaceneros llegan 200, 300 CVs por correo y por Computrabajo, y yo los reviso uno por uno para filtrar los que cumplen requisitos mínimos. Eso me toma días, fácil 8 horas a la semana cuando hay convocatoria, y casi siempre hay. Lo otro son las consultas de los trabajadores: ¿cuántos días de vacaciones me quedan?, ¿cuándo pagan la gratificación?, ¿me mandas mi boleta? Me escriben por WhatsApp a mi número personal, como 20 consultas al día, y cada una me toma unos minutos porque tengo que buscar en el Excel de vacaciones o en la carpeta de boletas. También redacto los contratos y adendas, eso es copiar una plantilla y cambiar datos, unas tres horas a la semana. Me encantaría dedicarme más a clima laboral y capacitación, que es para lo que estudié."
+    },
+    {
+      "nombre": "Entrevistado 5",
+      "rol": "Vendedor de campo",
+      "transcripcion": "Yo visito bodegas en San Juan de Lurigancho, como 25 por día. Tomo el pedido en un cuaderno o a veces el cliente me lo manda por WhatsApp con foto de su lista escrita a mano, y en la noche paso todo al sistema desde mi casa, eso me toma como una hora y media cada noche, imagínate. Si el cliente pide una cotización con descuento por volumen tengo que llamar a mi supervisor para que me apruebe y me demoro. Lo que me gusta es conversar con los clientes, conocerlos, eso es la venta. Lo que no me gusta es la digitación en la noche, llego cansado y a veces me equivoco con las cantidades y después hay devoluciones."
+    }
+  ]
+}
