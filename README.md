@@ -1,16 +1,15 @@
-# 🧭 Caio — un Chief AI Officer para empresas medianas
+# Caio — un Chief AI Officer para empresas medianas
 
 **Problema.** Toda empresa mediana en LatAm sabe que "tiene que usar IA", pero no sabe dónde. Una consultora cobra caro y tarda meses en el diagnóstico, y preguntarle al equipo no sirve: son expertos en su trabajo, no en IA.
 
 **Idea.** Un agente que **entrevista a la gente de la empresa** (por voz o texto, como en WhatsApp), entiende qué tareas hacen, cuánto tiempo les toman y qué les frustra, y entrega un **mapa priorizado de oportunidades de IA** con impacto en horas y un piloto de 2 semanas para cada una.
 
-> MVP construido en 24 h para postular al Quest 2 de V1 (UTEC Ventures).
 
 ## Qué hace este MVP
 
-1. **🎙️ Entrevista con Caio.** El agente hace la entrevista pregunta por pregunta. El trabajador responde con una nota de voz o por texto. El agente repregunta sobre frecuencia, tiempo, herramientas y frustraciones. Explica desde el inicio que el objetivo es quitar tareas aburridas, no recortar puestos.
-2. **📁 Notas de voz.** También se pueden subir audios de WhatsApp (`.opus`/`.ogg`), `.m4a`, `.mp3`, o pegar transcripciones. Caio transcribe y extrae cada tarea de forma estructurada: horas por semana, herramientas, dolor, potencial de IA (1–5), complejidad (1–5) y una cita textual que la respalda.
-3. **🗺️ Mapa de IA.** Cruza todas las entrevistas y agrupa tareas parecidas de distintas personas. Si tres áreas copian datos de PDFs a Excel, eso es **una** oportunidad. Después las prioriza por *horas recuperables ÷ complejidad*, marca los *quick wins* y señala los riesgos de adopción. El reporte se puede exportar.
+1. **Entrevista con Caio.** El agente hace la entrevista pregunta por pregunta. El trabajador responde con una nota de voz o por texto. El agente repregunta sobre frecuencia, tiempo, herramientas y frustraciones. Explica desde el inicio que el objetivo es quitar tareas aburridas, no recortar puestos.
+2. **Notas de voz.** También se pueden subir audios de WhatsApp (`.opus`/`.ogg`), `.m4a`, `.mp3`, o pegar transcripciones. Caio transcribe y extrae cada tarea de forma estructurada: horas por semana, herramientas, dolor, potencial de IA (1–5), complejidad (1–5) y una cita textual que la respalda.
+3. **Mapa de IA.** Cruza todas las entrevistas y agrupa tareas parecidas de distintas personas. Si tres áreas copian datos de PDFs a Excel, eso es **una** oportunidad. Después las prioriza por *horas recuperables ÷ complejidad*, marca los *quick wins* y señala los riesgos de adopción. El reporte se puede exportar.
 
 Incluye 5 entrevistas de ejemplo de una distribuidora ficticia de 250 empleados (contabilidad, atención al cliente, almacén, RR.HH., ventas).
 
@@ -51,4 +50,4 @@ Nota de voz / chat ──► Gemini (transcripción multimodal)
 - **Validación**: entrevistar a 20 empleados de una empresa real en 2 semanas y lograr que pague por implementar 1 flujo.
 
 ---
-Aaron Rojas Durand · Ciencias de la Computación, UTEC
+Aaron Rojas Durand - Ciencias de la Computación, UTEC
