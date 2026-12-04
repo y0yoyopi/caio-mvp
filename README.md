@@ -1,5 +1,7 @@
 # Caio — un Chief AI Officer para empresas medianas
 
+[![Abrir demo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://caio-mvpgit.streamlit.app)
+
 **Problema.** Toda empresa mediana en LatAm sabe que "tiene que usar IA", pero no sabe dónde. Una consultora cobra caro y tarda meses en el diagnóstico, y preguntarle al equipo no sirve: son expertos en su trabajo, no en IA.
 
 **Idea.** Un agente que **entrevista a la gente de la empresa** (por voz o texto, como en WhatsApp), entiende qué tareas hacen, cuánto tiempo les toman y qué les frustra, y entrega un **mapa priorizado de oportunidades de IA** con impacto en horas y un piloto de 2 semanas para cada una.
